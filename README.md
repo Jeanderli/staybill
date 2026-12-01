@@ -1,4 +1,15 @@
-# StayBill — Sistema de facturación hotelera
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00e5ff&height=170&section=header&text=StayBill&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Sistema%20de%20facturaci%C3%B3n%20hotelera&descAlignY=60&descSize=18" width="100%" alt="StayBill" />
+
+![Java](https://img.shields.io/badge/Java_21-0d1117?style=for-the-badge&logo=openjdk&logoColor=00e5ff)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=00e5ff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00e5ff)
+![React](https://img.shields.io/badge/React_19-0d1117?style=for-the-badge&logo=react&logoColor=00e5ff)
+![Tailwind](https://img.shields.io/badge/Tailwind_4-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00e5ff)
+![Estado](https://img.shields.io/badge/estado-en_desarrollo-7c4dff?style=for-the-badge)
+
+</div>
 
 Aplicación cliente-servidor para gestionar folios, huéspedes y la facturación de un hotel.
 Proyecto universitario: API REST en **Spring Boot** + frontend en **React**.
@@ -47,7 +58,8 @@ staybill/
 ## Cómo ejecutarlo
 
 ### 1. Base de datos
-Crear una base PostgreSQL llamada `staybill` y poner tu usuario y contraseña en
+Crear una base PostgreSQL llamada `staybill`. Las credenciales se leen de variables de entorno
+(`DB_URL`, `DB_USER`, `DB_PASSWORD`); si no las defines, usa los valores por defecto de
 `staybill/src/main/resources/application.properties`.
 
 ### 2. Backend (puerto 8080)
@@ -79,4 +91,6 @@ El avance por fases está en [ESTADO_DEL_PROYECTO.md](ESTADO_DEL_PROYECTO.md).
 
 ## Autor
 
-Jeanderli Mendoza — [@Jeanderli](https://github.com/Jeanderli)
+**Jeanderli Mendoza** — [@Jeanderli](https://github.com/Jeanderli)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:0d1117&height=90&section=footer" width="100%" alt="" />
